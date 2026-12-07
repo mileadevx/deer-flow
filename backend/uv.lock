@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
@@ -489,13 +489,21 @@ wheels = [
 
 [[package]]
 name = "boxlite"
-version = "0.9.7"
+version = "0.16.2"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/77/34fe448e7a1411b95c33df673305d64bacdfb031a5faae9faec82a32eaf8/boxlite-0.9.7-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:715ba342a80432279115ad41edf42b92993134402a7f4c73f23eb1327aa7ec29", size = 35518202, upload-time = "2026-07-01T12:55:41.757Z" },
-    { url = "https://files.pythonhosted.org/packages/02/2f/8ebf72c81afd07b3779ce206e85b32cf7b7baed98b811e966508ab9509cc/boxlite-0.9.7-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:01a2dd8b871213beb037a0c332bd94d9568aea7db0c1d39385ae789b73610055", size = 37616271, upload-time = "2026-07-01T12:55:45.01Z" },
-    { url = "https://files.pythonhosted.org/packages/5f/32/6d9d8e9dca8f6e387dfe874a6872b49529b7795b75e814b2a75015a66036/boxlite-0.9.7-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:2281d4613af8f56e05856883aac2cbaf0028d50895a67299cd4932585661f13a", size = 33781989, upload-time = "2026-07-01T12:55:47.944Z" },
-    { url = "https://files.pythonhosted.org/packages/e0/79/068b8a7de1fc9724d89ca7086754f0e6c6c80f8c74f9d95267006c49fe33/boxlite-0.9.7-cp313-cp313-macosx_14_0_arm64.whl", hash = "sha256:b8e68f2efe493112445f3150adac74de592974ba9c05025440e0ddf54870bc53", size = 35519183, upload-time = "2026-07-01T12:55:50.896Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/7f/5f03609ea7d0746d64e15ac0aafa5abbfd36c3e990529eca255ef706b800/boxlite-0.16.2-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:108d2e759ee292c5ef5be2cae5911fa015fcfe669c55316e59790158114bcfff", size = 40307222, upload-time = "2026-12-04T15:16:38.451Z" },
+    { url = "https://files.pythonhosted.org/packages/20/36/c1fc1b68cda94b673fdb62ac9fb44674fd6226a0b8bfc05c48966f864352/boxlite-0.16.2-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:32a9e9f32381752da34565db565433718d2292c5d8ebf152cabb129b0b25fbc4", size = 40966348, upload-time = "2026-12-04T15:16:41.562Z" },
+    { url = "https://files.pythonhosted.org/packages/91/88/88ce952426d94f10d90f84475c17052edb4b97d345113628ef8b7ccfe434/boxlite-0.16.2-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:d16d31c7ed6141d9370cef303a8ec40d0fc70a47fb0883cf836ee91553255733", size = 40113847, upload-time = "2026-12-04T15:16:45.196Z" },
+    { url = "https://files.pythonhosted.org/packages/da/51/5186630aa71f3862f31dd6824cc7fd6ac0d42d52def6011e57e38ac7fc33/boxlite-0.16.2-cp313-cp313-macosx_14_0_arm64.whl", hash = "sha256:ffb226740d704130dadce084eadb6e06a2585e92e6bc75581d2a5e75cf445400", size = 40306693, upload-time = "2026-12-04T15:16:48.915Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/49/e62acea9dbed108c47eafafc777ac0f820ccbd8cbb1976cdd4476c5506cd/boxlite-0.16.2-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:fd54b133435cb3774e718b243006e1bbd75273106e2278b133f9ad78bdc3553e", size = 40967488, upload-time = "2026-12-04T15:16:52.17Z" },
+    { url = "https://files.pythonhosted.org/packages/76/02/5e1ae9506408f55450b1063febbd50ed22a5a00edac26c142b1ca5a732ce/boxlite-0.16.2-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:b2dd08a4820b8f48495be1af85c59bc4e25cd0940c7015d45f065e044af99fa4", size = 40114241, upload-time = "2026-12-04T15:16:55.452Z" },
+    { url = "https://files.pythonhosted.org/packages/e8/a2/47987251350035776437ced66133b4e50cd273d1d3c9e5d761d1790cb427/boxlite-0.16.2-cp314-cp314-macosx_14_0_arm64.whl", hash = "sha256:d8aa3a3df65d2b93d69d19e79f3229aaf52a36b691f27e669b997163c3fcf1e2", size = 40316236, upload-time = "2026-12-04T15:17:02.007Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/e3/d1a328f9c232e71b896b86cd7e14114f0e076e7a5ecd4280defd7b4a7ac9/boxlite-0.16.2-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:805132365cf807a797d1f6b543ef9dff7a5b557b555f4050b5e4d3b5d5d0f6c0", size = 40979011, upload-time = "2026-12-04T15:17:06.202Z" },
+    { url = "https://files.pythonhosted.org/packages/26/ff/d7522dc67bd85d6edb00c00db228e0c22b85de1d447dc254449ac3d5e3c5/boxlite-0.16.2-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:cb0ca7f87ccd56b071bc32efdb076921cb808f60838e6e03196d1a66cfbf4730", size = 40121341, upload-time = "2026-12-04T15:17:09.758Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/76/b2bfef7b5a45112a7aca82b928635d8ae396dc13cacbf15bf80c8a293236/boxlite-0.16.2-cp314-cp314t-macosx_14_0_arm64.whl", hash = "sha256:b2a91f2b1266befa2bd06bbdcc103f86bb7127fe3ea24d2a6868548b420a9381", size = 40319920, upload-time = "2026-12-04T15:17:12.972Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/8d/8599698596f055a0558924af79966003717a3916c8ea48d1469b08346dc7/boxlite-0.16.2-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:99707513d88fbe98376ddf9253ad87a7d356f743f51f557fc4efd27cac90716f", size = 40986532, upload-time = "2026-12-04T15:17:16.619Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/b7/7a03b57f07ddca489014f079df55b6cb791176bd7c115a322540aea25880/boxlite-0.16.2-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:aecd87115d81d729f7e3ab2a1dae06492945641d9f6aa8e7a328127af31d7727", size = 40136082, upload-time = "2026-12-04T15:17:20.115Z" },
 ]
 
 [[package]]
@@ -805,6 +813,7 @@ wheels = [
 name = "deer-flow"
 version = "2.2.0.dev0"
 source = { virtual = "." }
+default-groups = ["dev", "extensions"]
 dependencies = [
     { name = "bcrypt" },
     { name = "deerflow-extension-api" },
@@ -4473,11 +4482,11 @@ wheels = [
 
 [[package]]
 name = "soupsieve"
-version = "2.8.4"
+version = "4.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/47/2c/0a5f6f8ee0d5589e48c7640213ed5175d52cf540a06725b628cc1a45d6ce/soupsieve-2.8.4.tar.gz", hash = "sha256:e121fd02e975c695e4e9e8774a5ee35d74714b59307868dcc5319ad2d9e3328e", size = 121110, upload-time = "2026-05-24T13:55:57.154Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7d/5e/19b7c5d20bc2f226c44f33a9d9aab9740efed7555b96e656231fd564e514/soupsieve-4.0.tar.gz", hash = "sha256:ccd6470b256394ac44b08b86fd94b30a17d335a5335c8a3d15565f7b03d3c8cf", size = 151929, upload-time = "2026-11-03T14:28:55.388Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5e/f5/0c41cb68dcae6b7de4fac4188a3a9589e21fb31df21ea3a2e888db95e6c9/soupsieve-2.8.4-py3-none-any.whl", hash = "sha256:e7e6b0769c8f51ed59acab6e994b00621096cfb1c640a7509295987388fbaf65", size = 37304, upload-time = "2026-05-24T13:55:55.406Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/18/d24df2f733ee0655c58717d51add4118a70e64692d0e47d403b9aac4cf98/soupsieve-4.0-py3-none-any.whl", hash = "sha256:5e7494bfce90e06676cfb4c5c2cf22243e98e5cf24646bb1ecdda46d318550a0", size = 50158, upload-time = "2026-11-03T14:28:53.988Z" },
 ]
 
 [[package]]
@@ -4575,8 +4584,8 @@ name = "standard-aifc"
 version = "3.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "audioop-lts", marker = "python_full_version >= '3.13'" },
-    { name = "standard-chunk", marker = "python_full_version >= '3.13'" },
+    { name = "audioop-lts" },
+    { name = "standard-chunk" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/c4/53/6050dc3dde1671eb3db592c13b55a8005e5040131f7509cef0215212cb84/standard_aifc-3.13.0.tar.gz", hash = "sha256:64e249c7cb4b3daf2fdba4e95721f811bde8bdfc43ad9f936589b7bb2fae2e43", size = 15240, upload-time = "2024-10-30T16:01:31.772Z" }
 wheels = [
