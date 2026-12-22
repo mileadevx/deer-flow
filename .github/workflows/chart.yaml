@@ -32,7 +32,7 @@ jobs:
     # vX.Y.Z tag is an immutable OCI artifact (GHCR won't let you overwrite
     # --version), so a regression must fail here, not on install.
     if: github.event_name == 'pull_request' || startsWith(github.ref, 'refs/tags/v')
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       contents: read
     steps:
@@ -85,7 +85,7 @@ jobs:
   publish-chart:
     if: startsWith(github.ref, 'refs/tags/v')
     needs: [verify-versions, validate-chart]
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       contents: read
       packages: write
